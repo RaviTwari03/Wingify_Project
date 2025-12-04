@@ -1,0 +1,125 @@
+<html>
+<head>
+<title>TestNG:  Dream Portal Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Dream Portal Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>9/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Dec 04 18:44:07 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>152 seconds (152974 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.DreamPortalTests.testDreamsDiaryCount()'><b>testDreamsDiaryCount</b><br>Test class: tests.DreamPortalTests<br>Test method: Verify Dreams Diary has exactly 10 entries</td>
+<td></td>
+<td>0</td>
+<td>tests.DreamPortalTests@59309333</td></tr>
+<tr>
+<td title='tests.DreamPortalTests.testLoadingAnimation()'><b>testLoadingAnimation</b><br>Test class: tests.DreamPortalTests<br>Test method: Verify loading animation appears and disappears after ~3 seconds</td>
+<td></td>
+<td>5</td>
+<td>tests.DreamPortalTests@59309333</td></tr>
+<tr>
+<td title='tests.DreamPortalTests.testAllColumnsFilledInDiary()'><b>testAllColumnsFilledInDiary</b><br>Test class: tests.DreamPortalTests<br>Test method: Verify all rows have three columns filled: Dream Name, Days Ago, Dream Type</td>
+<td></td>
+<td>0</td>
+<td>tests.DreamPortalTests@59309333</td></tr>
+<tr>
+<td title='tests.DreamPortalTests.testDreamsTotalStatistics()'><b>testDreamsTotalStatistics</b><br>Test class: tests.DreamPortalTests<br>Test method: Verify Dreams Total statistics: Good Dreams: 6, Bad Dreams: 4, Total Dreams: 10, Recurring Dreams: 2</td>
+<td></td>
+<td>1</td>
+<td>tests.DreamPortalTests@59309333</td></tr>
+<tr>
+<td title='tests.DreamPortalTests.testAIBasedDreamClassification()'><b>testAIBasedDreamClassification</b><br>Test class: tests.DreamPortalTests<br>Test method: AI-Based Dream Classification Validation (Bonus)</td>
+<td></td>
+<td>11</td>
+<td>tests.DreamPortalTests@59309333</td></tr>
+<tr>
+<td title='tests.DreamPortalTests.testMyDreamsButtonOpensNewTabs()'><b>testMyDreamsButtonOpensNewTabs</b><br>Test class: tests.DreamPortalTests<br>Test method: Verify clicking 'My Dreams' opens dreams-diary.html and dreams-total.html in new tabs/windows</td>
+<td></td>
+<td>69</td>
+<td>tests.DreamPortalTests@59309333</td></tr>
+<tr>
+<td title='tests.DreamPortalTests.testMainContentAndButtonVisible()'><b>testMainContentAndButtonVisible</b><br>Test class: tests.DreamPortalTests<br>Test method: Verify main content and 'My Dreams' button become visible</td>
+<td></td>
+<td>60</td>
+<td>tests.DreamPortalTests@59309333</td></tr>
+<tr>
+<td title='tests.DreamPortalTests.testDreamTypesValidation()'><b>testDreamTypesValidation</b><br>Test class: tests.DreamPortalTests<br>Test method: Verify all dream types are only 'Good' or 'Bad'</td>
+<td></td>
+<td>0</td>
+<td>tests.DreamPortalTests@59309333</td></tr>
+<tr>
+<td title='tests.DreamPortalTests.testRecurringDreamsIdentification()'><b>testRecurringDreamsIdentification</b><br>Test class: tests.DreamPortalTests<br>Test method: Assert 'Flying over mountains' and 'Lost in maze' are counted as recurring dreams</td>
+<td></td>
+<td>0</td>
+<td>tests.DreamPortalTests@59309333</td></tr>
+</table><p>
+</body>
+</html>

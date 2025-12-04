@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T18:44:07 IST" name="Dream Portal Suite" finished-at="2025-12-04T18:46:40 IST" duration-ms="152974">
+    <groups>
+    </groups>
+    <test started-at="2025-12-04T18:44:07 IST" name="Dream Portal Tests" finished-at="2025-12-04T18:46:40 IST" duration-ms="152974">
+      <class name="tests.DreamPortalTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:44:07 IST" name="setUp" finished-at="2025-12-04T18:44:10 IST" duration-ms="2575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoadingAnimation()[pri:1, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:44:10 IST" name="testLoadingAnimation" description="Verify loading animation appears and disappears after ~3 seconds" finished-at="2025-12-04T18:44:15 IST" duration-ms="5205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoadingAnimation -->
+        <test-method signature="testMainContentAndButtonVisible()[pri:2, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:44:15 IST" name="testMainContentAndButtonVisible" description="Verify main content and &#039;My Dreams&#039; button become visible" finished-at="2025-12-04T18:45:15 IST" duration-ms="60093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMainContentAndButtonVisible -->
+        <test-method signature="testMyDreamsButtonOpensNewTabs()[pri:3, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:45:15 IST" name="testMyDreamsButtonOpensNewTabs" description="Verify clicking &#039;My Dreams&#039; opens dreams-diary.html and dreams-total.html in new tabs/windows" finished-at="2025-12-04T18:46:25 IST" duration-ms="69670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMyDreamsButtonOpensNewTabs -->
+        <test-method signature="testDreamsDiaryCount()[pri:4, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:46:25 IST" name="testDreamsDiaryCount" description="Verify Dreams Diary has exactly 10 entries" finished-at="2025-12-04T18:46:26 IST" duration-ms="704" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDreamsDiaryCount -->
+        <test-method signature="testDreamTypesValidation()[pri:5, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:46:26 IST" name="testDreamTypesValidation" description="Verify all dream types are only &#039;Good&#039; or &#039;Bad&#039;" finished-at="2025-12-04T18:46:26 IST" duration-ms="527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDreamTypesValidation -->
+        <test-method signature="testAllColumnsFilledInDiary()[pri:6, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:46:26 IST" name="testAllColumnsFilledInDiary" description="Verify all rows have three columns filled: Dream Name, Days Ago, Dream Type" finished-at="2025-12-04T18:46:27 IST" duration-ms="755" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAllColumnsFilledInDiary -->
+        <test-method signature="testDreamsTotalStatistics()[pri:7, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:46:27 IST" name="testDreamsTotalStatistics" description="Verify Dreams Total statistics: Good Dreams: 6, Bad Dreams: 4, Total Dreams: 10, Recurring Dreams: 2" finished-at="2025-12-04T18:46:28 IST" duration-ms="1150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDreamsTotalStatistics -->
+        <test-method signature="testRecurringDreamsIdentification()[pri:8, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:46:28 IST" name="testRecurringDreamsIdentification" description="Assert &#039;Flying over mountains&#039; and &#039;Lost in maze&#039; are counted as recurring dreams" finished-at="2025-12-04T18:46:29 IST" duration-ms="436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRecurringDreamsIdentification -->
+        <test-method signature="testAIBasedDreamClassification()[pri:9, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:46:29 IST" name="testAIBasedDreamClassification" description="AI-Based Dream Classification Validation (Bonus)" finished-at="2025-12-04T18:46:40 IST" duration-ms="11268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAIBasedDreamClassification -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DreamPortalTests@59309333]" started-at="2025-12-04T18:46:40 IST" name="tearDown" finished-at="2025-12-04T18:46:40 IST" duration-ms="499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DreamPortalTests -->
+    </test> <!-- Dream Portal Tests -->
+  </suite> <!-- Dream Portal Suite -->
+</testng-results>
